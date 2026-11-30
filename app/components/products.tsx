@@ -123,9 +123,10 @@ const familyKitProduct: Product = {
     "Ilustración del Kit Antidengue Familiar con mochila, mosquitero y suministros",
   imageFit: "contain",
   specifications: [
-    "Mochila Rojas XL.",
+    "Mochila Roja XL.",
     "Linterna.",
     "Botiquín de primeros auxilios.",
+    "Accesorios dieversos.",
   ],
 };
 

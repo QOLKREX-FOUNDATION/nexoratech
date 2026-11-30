@@ -39,14 +39,14 @@ const standardKitProduct: Product = {
 
 const riskProducts: Product[] = [
   {
-    name: "Barrera NEX",
+    name: "BARRERA DE CONTENCIÓN",
     brandLogo: { src: "/logos/logo-nexora.jpeg", alt: "NEXORA TECH" },
     category: "Protección contra inundaciones",
     description:
       "Barrera modular para ayudar a proteger accesos y zonas expuestas ante aniegos.",
-    image: "/products/barrera-antiinundacion.jpeg",
+    image: "/products/barrera-antiinundacion2.jpeg",
     imageHover: "/products/barrera-antiinundacion-sinfondo.jpeg",
-    imageAlt: "Barrera modular NEX para protección contra inundaciones",
+    imageAlt: "Barrera de contención para protección contra inundaciones",
     imageFit: "cover",
     specifications: [
       "Alto: 60 cm",
@@ -72,6 +72,22 @@ const riskProducts: Product[] = [
     ],
   },
   {
+    name: "Geobolsas",
+    brandLogo: { src: "/logos/logo-geobolsas.jpeg", alt: "Geobolsas" },
+    category: "Protección contra inundaciones",
+    description:
+      "Geobolsas para formar barreras de contención según la evaluación del terreno.",
+    image: "/products/geobolsas.jpeg",
+    imageHover: "/products/geobolsa-sinfondo.jpeg",
+    imageAlt: "Geobolsas utilizadas como barrera de contención",
+    imageFit: "cover",
+    specifications: [
+      "Formato y cantidad según las condiciones del terreno.",
+      "Aplicación y despliegue se definen para cada proyecto.",
+      "Solicita asesoría para elegir la configuración adecuada.",
+    ],
+  },
+  {
     name: "Blocktech",
     brandLogo: { src: "/logos/logo-blocktech.jpeg", alt: "Blocktech" },
     category: "Sistemas de contención",
@@ -94,39 +110,22 @@ const riskProducts: Product[] = [
       alt: "Kit Antidengue",
     },
   },
-  {
-    name: "Geobolsas",
-    brandLogo: { src: "/logos/logo-geobolsas.jpeg", alt: "Geobolsas" },
-    category: "Protección contra inundaciones",
-    description:
-      "Geobolsas para formar barreras de contención según la evaluación del terreno.",
-    image: "/products/geobolsas.jpeg",
-    imageHover: "/products/geobolsa-sinfondo.jpeg",
-    imageAlt: "Geobolsas utilizadas como barrera de contención",
-    imageFit: "cover",
-    specifications: [
-      "Formato y cantidad según las condiciones del terreno.",
-      "Aplicación y despliegue se definen para cada proyecto.",
-      "Solicita asesoría para elegir la configuración adecuada.",
-    ],
-  },
 ];
 
 const familyKitProduct: Product = {
-  name: "Kit Antidengue Familiar",
-  category: "Prevención sanitaria",
+  name: "Mochila de Emergencia Familiar",
+  category: "Prevención Anti Sismos",
   description:
     "Una presentación para apoyar medidas de prevención en hogares y comunidades.",
-  image: "/products/kitantidenguefamiliar.jpeg",
-  imageHover: "/products/kitantidenguefamiliar-sinfondo.jpeg",
+  image: "/products/mochiladeemergenciaantisismo.jpeg",
+  imageHover: "/products/mochiladeemergenciaantisismo-sinfondo.jpeg",
   imageAlt:
     "Ilustración del Kit Antidengue Familiar con mochila, mosquitero y suministros",
   imageFit: "contain",
   specifications: [
-    "Mosquitero para cama y malla protectora para tanques.",
-    "Repelente de insectos, sales de rehidratación oral y paracetamol.",
-    "Puede incluir malathion para control vectorial, según presentación.",
-    "Contenido sujeto a la ficha del proveedor y a las recomendaciones sanitarias vigentes.",
+    "Mochila Rojas XL.",
+    "Linterna.",
+    "Botiquín de primeros auxilios.",
   ],
 };
 
@@ -363,31 +362,36 @@ export function ProductShowcase() {
       >
         <div className="kit-feature__content">
           <p className="eyebrow">
-            <span></span> Somos NEXORA TECH
+            <span></span> Anti Sismos
           </p>
-          <h2>¿Qué es el Kit Antidengue?</h2>
-          <p className="kit-feature__subtitle">El Kit Antidengue Familiar</p>
+          <h2>¿Qué es la Mochila de Emergencia Anti Sismos?</h2>
+          <p className="kit-feature__subtitle">
+            Mochila de Emergencia Familiar
+          </p>
           <p>
-            Una presentación pensada para apoyar la prevención en el hogar y la
-            comunidad. Incluye artículos como mosquitero para cama, malla para
-            tanques, repelente y productos de uso sanitario.
+            Una solución diseñada para brindar apoyo a las familias ante
+            situaciones de emergencia ocasionadas por sismos. Incluye artículos
+            esenciales de primeros auxilios, iluminación, comunicación,
+            hidratación, alimentación y protección personal para afrontar una
+            situación de emergencia.
           </p>
           <ul className="kit-feature__benefits">
-            <li>Protección para la familia</li>
-            <li>Apoyo para reducir criaderos de zancudos</li>
-            <li>Para hogares, escuelas y comunidades</li>
+            <li>Elementos básicos para la atención de emergencias.</li>
+            <li>Insumos de supervivencia y protección familiar.</li>
+            <li>Preparación para hogares, escuelas y comunidades.</li>
           </ul>
           <button
             className="button button--accent"
             type="button"
             onClick={() => setSelectedProduct(familyKitProduct)}
           >
-            Ver detalles del kit familiar <span aria-hidden="true">↗</span>
+            Ver detalles de la mochila de emergencia
+            <span aria-hidden="true">↗</span>
           </button>
           <p className="kit-feature__disclaimer">
-            El contenido exacto se confirma según la presentación disponible.
-            Sigue siempre las indicaciones del etiquetado y de las autoridades
-            sanitarias.
+            El contenido del kit se presenta como una solución de preparación
+            ante sismos. Los productos y cantidades se detallan según la
+            presentación disponible.
           </p>
         </div>
         <div className="kit-feature__visual">

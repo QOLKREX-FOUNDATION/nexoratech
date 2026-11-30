@@ -126,7 +126,7 @@ const familyKitProduct: Product = {
     "Mochila Roja XL.",
     "Linterna.",
     "Botiquín de primeros auxilios.",
-    "Accesorios dieversos.",
+    "Accesorios diversos.",
   ],
 };
 

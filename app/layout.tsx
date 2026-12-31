@@ -75,7 +75,7 @@ export default function RootLayout({
               image: "https://nexoratech.global/logo-nexora.jpeg",
               description:
                 "Equipamiento para prevención de riesgos, protección de infraestructura y continuidad operativa en Perú.",
-              telephone: "+51994748870",
+              telephone: "+51904375428",
               email: "info@nexoratech.global",
               address: {
                 "@type": "PostalAddress",

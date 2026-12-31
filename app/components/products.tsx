@@ -18,7 +18,7 @@ type Product = {
   specifications: string[];
 };
 
-const whatsappNumber = "51994748870";
+const whatsappNumber = "51904375428";
 
 const standardKitProduct: Product = {
   name: "Kit Antidengue",
@@ -500,7 +500,7 @@ export function ProductShowcase() {
                 rel="noreferrer"
               >
                 <WhatsAppIcon className="whatsapp-icon" />
-                WhatsApp +51 994 748 870
+                WhatsApp +51 904 375 428
               </a>
             </div>
           </div>
@@ -517,7 +517,7 @@ export function WhatsAppFloat() {
       href={`https://wa.me/${whatsappNumber}?text=${encodeURIComponent("Hola, quisiera información sobre sus productos.")}`}
       target="_blank"
       rel="noreferrer"
-      aria-label="Escríbenos por WhatsApp al +51 994 748 870"
+      aria-label="Escríbenos por WhatsApp al +51 904 375 428"
     >
       <WhatsAppIcon className="whatsapp-icon" />
       <span>WhatsApp</span>

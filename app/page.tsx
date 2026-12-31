@@ -128,7 +128,7 @@ export default function Home() {
             <span aria-hidden="true">✉</span> info@nexoratech.global
           </a>
           <span className="contact-bar__phone">
-            <span aria-hidden="true">☎</span> (+51) 994 748 870
+            <span aria-hidden="true">☎</span> (+51) 904 375 428
           </span>
           <span className="contact-bar__address">
             <span aria-hidden="true">⌖</span> Av. Mariategui 1030, Jesús María
@@ -449,12 +449,12 @@ export default function Home() {
                   ↗
                 </span>
               </a>
-              <a className="contact-card" href="tel:+51994748870">
+              <a className="contact-card" href="tel:+51904375428">
                 <span className="contact-card__icon" aria-hidden="true">
                   <ContactIcon name="phone" />
                 </span>
                 <span className="contact-card__label">Llámanos</span>
-                <strong>(+51) 994 748 870</strong>
+                <strong>(+51) 904 375 428</strong>
                 <span className="contact-card__arrow" aria-hidden="true">
                   ↗
                 </span>
@@ -519,9 +519,9 @@ export default function Home() {
               <ContactIcon name="mail" />
               <span>info@nexoratech.global</span>
             </a>
-            <a href="tel:+51994748870">
+            <a href="tel:+51904375428">
               <ContactIcon name="phone" />
-              <span>(+51) 994 748 870</span>
+              <span>(+51) 904 375 428</span>
             </a>
             <a
               href="https://maps.google.com/?q=Av.+Mariategui+1030,+Jes%C3%BAs+Mar%C3%ADa,+Lima,+Per%C3%BA"
